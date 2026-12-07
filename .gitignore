@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+.venv/
+venv/
+.env
+.env.local
+
+.ipynb_checkpoints/
+Thumbs.db
+Desktop.ini
+.DS_Store
